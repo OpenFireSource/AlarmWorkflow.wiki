@@ -1,0 +1,1 @@
+Willkommen im AlarmWorkflow (OpenFireSource) Wiki! Hier findet Ihr (hauptsächlich) Wissenswertes zur Entwicklung mit AlarmWorkflow.
