@@ -22,6 +22,7 @@ Oder
 
 ## Manuell
 Alternativ die Solutions in folgender Reihenfolge bauen:
+
 1. Shared/AlarmWorkflow.Shared.sln
 2. Shared/AlarmWorkflow.Shared.Jobs.sln
 3. Shared/AlarmWorkflow.Shared.Parser.sln
