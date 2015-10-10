@@ -1,8 +1,5 @@
 ## Forum
 [openfiresource.de](openfiresource.de)
 
-## Wiki
-[http://openfiresource.de/wiki/](http://openfiresource.de/wiki/)
-
-## Bugtracker/Feature roadmap
+## Bugtracker & Feature Roadmap
 [http://www.openfiresource.de/bugs](http://www.openfiresource.de/bugs)
